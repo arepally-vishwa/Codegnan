@@ -1,0 +1,16 @@
+show databases;
+use codegnan;
+show tables;
+use companydb;
+show tables;
+select * from employees;
+select emp_name , ifnull(department,'not assigned') from employees;
+ select emp_name, ifnull(bonus, '0') from employees;
+select * from employees where phone is null;
+select emp_name ,phone from employees where phone is null;
+select emp_name, salary, ifnull(bonus,0) ,salary + ifnull(bonus,0) as total_amount from employees;  
+select emp_name , coalesce(bonus, commission ,0) from employees;
+select * from employees where department is null;
+select emp_name , ifnull(phone, 'nophone') from employees;
+select emp_name ,nullif(salary,60000) from employees;
+select emp_name , nullif(bonus,5000) from employees;
